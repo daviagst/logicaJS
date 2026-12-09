@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <ul id="desserts">
+        <li>Cake</li>
+        <li>Pie</li>
+    </ul>
+
+
+    <script>
+        const dessertsList = document.getElementById("desserts")
+        const listItem = document.createElement("li")
+        listItem.textContent = "Cookie"
+        dessertsList.appendChild(listItem)
+
+        const removeItem = document.querySelector("#desserts li:first-of-type")
+        dessertsList.removeChild(removeItem)
+    </script>
+</body>
+
+</html>
